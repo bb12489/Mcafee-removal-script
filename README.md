@@ -1,0 +1,1 @@
+# Mcafee-removal-script
